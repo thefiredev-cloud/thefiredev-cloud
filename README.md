@@ -6,6 +6,8 @@ I build private AI that runs on hardware you own: a home inference cluster, the 
 
 ## The Kodros stack
 
+![Kodros AI Stack Whiteboard](https://raw.githubusercontent.com/thefiredev-cloud/kodros-fleet-orchestration/main/assets/kodros-ai-stack-whiteboard-dark.png)
+
 ```mermaid
 flowchart LR
   subgraph Clients
@@ -36,6 +38,8 @@ Phones and desktops talk to one hub over a private VPN. The hub runs the agent g
 
 | Repo | What it is |
 |---|---|
+| [kodros-edge-twin](https://github.com/thefiredev-cloud/kodros-edge-twin) | Real-time MQTT and OPC-UA edge telemetry collector (Rust), SQLite 24/7 digital twin (Python), TypeScript UI, and multi-agent perception with human safety gates. |
+| [kodros-fleet-orchestration](https://github.com/thefiredev-cloud/kodros-fleet-orchestration) | Dual-seat AI fleet architecture, 4-phase disjoint swarm workflow template, pure-Rust theme proxy, 100%-local offline voice pipeline, and whiteboard diagrams. |
 | [kodros-vram-pool](https://github.com/thefiredev-cloud/kodros-vram-pool) | One OpenAI-compatible endpoint in front of every machine with GPU memory, with failover and a hot-swap slot. Rust. |
 | [kodros-gb10-deepseek-tp2](https://github.com/thefiredev-cloud/kodros-gb10-deepseek-tp2) | DeepSeek-V4.1-Flash (a China-origin model) across a DGX Spark and an Ascent GX10: settings, watchdogs and measured throughput. |
 | [kodros-modeldeck](https://github.com/thefiredev-cloud/kodros-modeldeck) | Local model fleet dashboard with a three-check gate on cluster model swaps. Python. |
@@ -58,6 +62,12 @@ Phones and desktops talk to one hub over a private VPN. The hub runs the agent g
 | [kodros-bot](https://github.com/thefiredev-cloud/kodros-bot) | Self-hostable bot app on Hermes Agent, one computer per bot. Fork of Rakazo. |
 
 Also: [airpods-max-sidetone](https://github.com/thefiredev-cloud/airpods-max-sidetone) (PipeWire sidetone for AirPods Max), [reach-plugins](https://github.com/thefiredev-cloud/reach-plugins) and [reach-plugins-registry](https://github.com/thefiredev-cloud/reach-plugins-registry) (Reach SSH client), and forks of [Reach](https://github.com/thefiredev-cloud/Reach) and [hermes-agent](https://github.com/thefiredev-cloud/hermes-agent), where upstream is canonical.
+
+## Hugging Face Hardware Compute & Application Recipes
+
+- Profile: [huggingface.co/thefiredev](https://huggingface.co/thefiredev)
+- [thefiredev/kodros-hardware-and-agent-recipes](https://huggingface.co/datasets/thefiredev/kodros-hardware-and-agent-recipes): Dual-GB10 serving, M4 Pro offline voice + Vulkan LLM, multi-agent perception swarms, and edge telemetry digital twin recipes.
+- [thefiredev/kodros-cluster-recipes](https://huggingface.co/thefiredev/kodros-cluster-recipes): Dual-node DGX Spark + Ascent GX10 Flare/vLLM/llama.cpp container recipes, patches, and measured throughput.
 
 ## Products
 
