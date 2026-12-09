@@ -34,10 +34,21 @@ flowchart LR
 
 Phones and desktops talk to one hub over a private VPN. The hub runs the agent gateway, MCP tools and a router that picks which machine serves each model. The big model runs across two GB10 machines, so the agent path needs no hosted model. The product sites run separately on Vercel with Supabase and Stripe.
 
+## Flagship software and infrastructure
+
+- [kodros-approval-proxy](https://github.com/thefiredev-cloud/kodros-approval-proxy): Zero-dependency Rust runtime AI agent approval gate, prompt-injection scanner, kill switch, and hash-chained compliance proxy.
+- [kodros-fleet-pulse](https://github.com/thefiredev-cloud/kodros-fleet-pulse): Zero-dependency pure-Rust CLI for private mesh fleet telemetry, RTT latency checks, and capability reports.
+- [kodros-geo-stats](https://github.com/thefiredev-cloud/kodros-geo-stats): Zero-dependency Rust satellite NDVI/NDBI/NDWI spectral stats, solar clear-sky irradiance, and property z-score engine.
+- [kodros-edge-twin](https://github.com/thefiredev-cloud/kodros-edge-twin): Real-time MQTT and OPC-UA edge telemetry collector (Rust), SQLite 24/7 digital twin (Python), TypeScript UI, and multi-agent perception with human safety gates.
+- [kodros-fleet-orchestration](https://github.com/thefiredev-cloud/kodros-fleet-orchestration): Dual-seat AI fleet architecture, 4-phase disjoint swarm workflow template, pure-Rust theme proxy, local offline voice pipeline, and whiteboard diagrams.
+
 ## Public repositories
 
 | Repo | What it is |
 |---|---|
+| [kodros-approval-proxy](https://github.com/thefiredev-cloud/kodros-approval-proxy) | Zero-dependency Rust runtime AI agent approval gate, prompt-injection scanner, kill switch, and hash-chained compliance proxy. |
+| [kodros-fleet-pulse](https://github.com/thefiredev-cloud/kodros-fleet-pulse) | Zero-dependency pure-Rust CLI for private mesh fleet telemetry, RTT latency checks, and capability reports. |
+| [kodros-geo-stats](https://github.com/thefiredev-cloud/kodros-geo-stats) | Zero-dependency Rust satellite NDVI/NDBI/NDWI spectral stats, solar clear-sky irradiance, and property z-score engine. |
 | [kodros-edge-twin](https://github.com/thefiredev-cloud/kodros-edge-twin) | Real-time MQTT and OPC-UA edge telemetry collector (Rust), SQLite 24/7 digital twin (Python), TypeScript UI, and multi-agent perception with human safety gates. |
 | [kodros-fleet-orchestration](https://github.com/thefiredev-cloud/kodros-fleet-orchestration) | Dual-seat AI fleet architecture, 4-phase disjoint swarm workflow template, pure-Rust theme proxy, 100%-local offline voice pipeline, and whiteboard diagrams. |
 | [kodros-vram-pool](https://github.com/thefiredev-cloud/kodros-vram-pool) | One OpenAI-compatible endpoint in front of every machine with GPU memory, with failover and a hot-swap slot. Rust. |
@@ -58,7 +69,7 @@ Phones and desktops talk to one hub over a private VPN. The hub runs the agent g
 | [eufy-camera-mcp](https://github.com/thefiredev-cloud/eufy-camera-mcp) | MCP server with view-only access to an allowlist of local cameras. |
 | [omarchy-doctors](https://github.com/thefiredev-cloud/omarchy-doctors) | Four read-only diagnostics for an Omarchy desktop: display lag, input, bar plugins and Quickshell crashes. |
 | [omarchy-ai-token-bar](https://github.com/thefiredev-cloud/omarchy-ai-token-bar) | Two Omarchy bar widgets that count AI tokens from local agent logs and from a local model cluster. |
-| [omarchy-deck](https://github.com/thefiredev-cloud/omarchy-deck) | Omarchy Deck source: iOS app, MCP server and web view. Being published; the link works once the repo is public. |
+| [omarchy-deck](https://github.com/thefiredev-cloud/omarchy-deck) | Self-hosted status board and touch remote: Rust server, web UI, iOS and Apple Watch app, read-only MCP server. |
 | [kodros-bot](https://github.com/thefiredev-cloud/kodros-bot) | Self-hostable bot app on Hermes Agent, one computer per bot. Fork of Rakazo. |
 
 Also: [airpods-max-sidetone](https://github.com/thefiredev-cloud/airpods-max-sidetone) (PipeWire sidetone for AirPods Max), [reach-plugins](https://github.com/thefiredev-cloud/reach-plugins) and [reach-plugins-registry](https://github.com/thefiredev-cloud/reach-plugins-registry) (Reach SSH client), and forks of [Reach](https://github.com/thefiredev-cloud/Reach) and [hermes-agent](https://github.com/thefiredev-cloud/hermes-agent), where upstream is canonical.
@@ -66,8 +77,11 @@ Also: [airpods-max-sidetone](https://github.com/thefiredev-cloud/airpods-max-sid
 ## Hugging Face Hardware Compute & Application Recipes
 
 - Profile: [huggingface.co/thefiredev](https://huggingface.co/thefiredev)
-- [thefiredev/kodros-hardware-and-agent-recipes](https://huggingface.co/datasets/thefiredev/kodros-hardware-and-agent-recipes): Dual-GB10 serving, M4 Pro offline voice + Vulkan LLM, multi-agent perception swarms, and edge telemetry digital twin recipes.
-- [thefiredev/kodros-cluster-recipes](https://huggingface.co/thefiredev/kodros-cluster-recipes): Dual-node DGX Spark + Ascent GX10 Flare/vLLM/llama.cpp container recipes, patches, and measured throughput.
+- Collection: [Kodros Local AI Hardware, Compute, and Agent Recipes](https://huggingface.co/collections/thefiredev/kodros-local-ai-hardware-compute-and-agent-recipes-6b1900fd3130202b1e8999ef)
+- Space: [thefiredev/kodros-edge-twin-live](https://huggingface.co/spaces/thefiredev/kodros-edge-twin-live): Live interactive showcase for the Kodros real-time edge telemetry and digital twin stack.
+- Dataset: [thefiredev/kodros-edge-telemetry-traces](https://huggingface.co/datasets/thefiredev/kodros-edge-telemetry-traces): 1,000-record edge telemetry trace dataset from the Kodros digital twin pipeline.
+- Dataset: [thefiredev/kodros-hardware-and-agent-recipes](https://huggingface.co/datasets/thefiredev/kodros-hardware-and-agent-recipes): Dual-GB10 serving, M4 Pro offline voice + Vulkan LLM, multi-agent perception swarms, and edge telemetry digital twin recipes.
+- Model repo: [thefiredev/kodros-cluster-recipes](https://huggingface.co/thefiredev/kodros-cluster-recipes): Dual-node DGX Spark + Ascent GX10 Flare/vLLM/llama.cpp container recipes, patches, and measured throughput.
 
 ## Products
 
